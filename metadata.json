@@ -1,0 +1,37 @@
+{
+  "project": "ConcreteAI",
+  "class_names": [
+    "No Crack",
+    "Crack"
+  ],
+  "positive_class": "Crack",
+  "image_size": [
+    224,
+    224
+  ],
+  "input_format": "RGB float pixels in range 0 to 255",
+  "threshold": 0.5,
+  "models": {
+    "custom_cnn": "custom_cnn.keras",
+    "mobilenetv2": "mobilenetv2.keras"
+  },
+  "split": "Stratified image-level 70/15/15; source-image grouping not verified",
+  "test_metrics": [
+    {
+      "Model": "Custom CNN",
+      "Accuracy": 0.9981666666666666,
+      "Precision": 0.9976689976689976,
+      "Recall": 0.9986666666666667,
+      "F1-score": 0.998167582875229,
+      "ROC-AUC": 0.9999652222222222
+    },
+    {
+      "Model": "MobileNetV2",
+      "Accuracy": 0.9983333333333333,
+      "Precision": 0.9976697736351531,
+      "Recall": 0.999,
+      "F1-score": 0.9983344437041972,
+      "ROC-AUC": 0.999987
+    }
+  ]
+}

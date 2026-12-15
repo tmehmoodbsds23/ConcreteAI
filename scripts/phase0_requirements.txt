@@ -1,0 +1,18 @@
+# Phase 0 - ConcreteAI model verification (Windows)
+# Models were saved with Keras 3.15.1 (.keras metadata.json). Load with a matching Keras 3.x.
+# Recommended Python: 3.12.x (64-bit) or 3.11.x.
+
+# Preferred (install in this order; let pip resolve):
+keras==3.15.1
+tensorflow>=2.18
+numpy>=1.26,<3
+Pillow>=10
+h5py>=3.10
+
+# NOTE: Some tensorflow releases pin a specific keras minor version. If pip reports a
+# keras/tensorflow conflict, use this fallback (standalone Keras 3.15.1 + TF backend):
+#   pip install --upgrade pip
+#   pip install tensorflow>=2.18
+#   pip install --upgrade --force-reinstall keras==3.15.1
+#   pip install numpy pillow h5py
+# Then run verification. The verification script tries standalone keras first, then tf.keras.
